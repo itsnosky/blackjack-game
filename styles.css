@@ -1,0 +1,57 @@
+body {
+  text-align: center;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  margin-top: 20px;
+  color: goldenrod;
+}
+
+.container {
+  background-color: rgb(34, 95, 34);
+  width: 800px;
+  height: 80vh;
+}
+
+p{
+  color: white;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+#message-el {
+  font-style: italic;
+}
+
+.start-btn {
+  background-color: goldenrod;
+  width: 150px;
+  height: 40px;
+  color: rgb(34, 95, 34);
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 2px;
+  margin-bottom: 10px;
+}
+
+.newCard-btn {
+  background-color: goldenrod;
+  width: 150px;
+  height: 40px;
+  color: rgb(34, 95, 34);
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 2px; 
+}
